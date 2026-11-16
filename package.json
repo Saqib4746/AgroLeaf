@@ -1,0 +1,10 @@
+{
+  "name": "agroleaf-ai",
+  "private": true,
+  "version": "1.0.0",
+  "packageManager": "pnpm@9.15.4",
+  "scripts": {
+    "build": "cd frontend && pnpm run build",
+    "dev": "cd frontend && pnpm run dev"
+  }
+}
