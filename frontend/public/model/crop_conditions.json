@@ -1,0 +1,800 @@
+[
+  {
+    "id": "corn-cercospora-leaf-spot",
+    "raw_class": "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+    "crop": "Corn (Maize)",
+    "condition_name": "Gray Leaf Spot (Cercospora Leaf Spot)",
+    "category": "Fungal",
+    "scientific_name": "Cercospora zeae-maydis",
+    "is_healthy": false,
+    "severity": "Moderate to High",
+    "description": "Gray Leaf Spot (GLS) is one of the most yield-limiting foliar fungal diseases of maize globally, thriving under warm temperatures and prolonged high relative humidity.",
+    "symptoms": [
+      "Small, dark, moist-looking spots with yellow chlorotic halos that elongate into rectangular, tan-to-gray lesions.",
+      "Lesions strictly delimited by parallel leaf veins, giving them a distinct blocky or rectangular appearance.",
+      "Lesions may coalesce under severe pressure, leading to extensive blighting and premature leaf death."
+    ],
+    "possible_causes": [
+      "Fungal pathogen Cercospora zeae-maydis overwintering in surface corn crop residues.",
+      "Consecutive corn-on-corn planting combined with minimum or zero tillage practices.",
+      "Extended periods of leaf wetness (>12 hours) and warm temperatures (24°C–32°C / 75°F–90°F)."
+    ],
+    "field_inspection": [
+      "Begin scouting lower leaves at V8 to tasseling stage (VT), where initial infections appear.",
+      "Assess lesion progression upward towards the ear leaf during pollination and grain fill.",
+      "Distinguish from Northern Corn Leaf Blight by observing vein-delimited rectangular margins rather than oval cigar shapes."
+    ],
+    "cultural_management": [
+      "Rotate out of corn for at least 1–2 seasons to non-host crops (soybean, small grains) to decompose residue.",
+      "Select corn hybrids with proven genetic resistance scores to Gray Leaf Spot.",
+      "Manage crop residue through clean plowing where soil conservation guidelines permit."
+    ],
+    "biological_control": [
+      "Biological control agents such as Bacillus subtilis and Trichoderma harzianum show antagonism against Cercospora spores in integrated trials, though field efficacy requires precise timing."
+    ],
+    "chemical_management": [
+      "Foliar fungicides (strobilurin, triazole, or SDHI modes of action) may be warranted if lesions reach the ear leaf or higher around VT/R1 on susceptible hybrids.",
+      "Rotate fungicide classes (FRAC groups 3, 7, 11) to avoid pathogen resistance buildup.",
+      "Always follow EPA/local registered product labels; do not spray indiscriminately."
+    ],
+    "prevention": [
+      "Plant certified resistant corn hybrids.",
+      "Ensure balanced plant nutrition avoiding excessive late vegetative nitrogen.",
+      "Implement multi-year crop rotations."
+    ],
+    "fertilizer_applicability": "Fertilizers are not fungicides. Balanced nitrogen and potassium fertility supports overall stalk strength, but excessive nitrogen can increase canopy density and humidity. Conduct standard pre-plant soil tests.",
+    "scientific_references": [
+      "Purdue Extension - Diseases of Corn: Gray Leaf Spot (BP-56-W)",
+      "University of Illinois Extension - Corn Disease Compendium: Gray Leaf Spot",
+      "Iowa State University Extension - Cercospora Leaf Spot Management Guide"
+    ]
+  },
+  {
+    "id": "corn-common-rust",
+    "raw_class": "Corn_(maize)___Common_rust_",
+    "crop": "Corn (Maize)",
+    "condition_name": "Common Rust",
+    "category": "Fungal",
+    "scientific_name": "Puccinia sorghi",
+    "is_healthy": false,
+    "severity": "Moderate",
+    "description": "Common Rust is caused by the obligate biotrophic fungus Puccinia sorghi. It is dispersed by windblown urediniospores travelling long distances from warmer southern regions.",
+    "symptoms": [
+      "Oval to elongate cinnamon-brown to golden-brown pustules (uredinia) on both upper and lower leaf surfaces.",
+      "Pustules rupture the leaf epidermis, releasing powdery rusty-red spores when rubbed.",
+      "As crop matures, pustules may turn dark brownish-black as overwintering teliospores form."
+    ],
+    "possible_causes": [
+      "Airborne transport of Puccinia sorghi spores on prevailing storm currents.",
+      "Cool to moderate temperatures (16°C–25°C / 60°F–77°F) with high relative humidity (>95%) and night dew.",
+      "Susceptible sweet corn varieties or inbred seed corn lines."
+    ],
+    "field_inspection": [
+      "Examine both upper and lower leaf surfaces; common rust pustules occur equally on both sides (unlike southern rust which concentrates on the upper surface).",
+      "Rub questionable spots with a white cloth or finger to check for reddish-brown spore transfer."
+    ],
+    "cultural_management": [
+      "Most commercial field corn hybrids possess single-gene (Rp genes) or partial adult-plant resistance that prevents economic loss.",
+      "Plant early in the season to allow crop development ahead of peak southern spore migrations.",
+      "In sweet corn, choose resistant cultivars with high tolerance."
+    ],
+    "biological_control": [
+      "Hyperparasitic fungi such as Sphaerellopsis filum naturally parasitize rust pustules, though commercial biocontrol availability is limited."
+    ],
+    "chemical_management": [
+      "Fungicide treatment is rarely economical in field corn unless pustule coverage exceeds 10% on upper leaves prior to brown silk on susceptible hybrids.",
+      "In commercial sweet corn, early fungicide application (triazole or strobilurin) upon initial detection can prevent cosmetic and yield damage."
+    ],
+    "prevention": [
+      "Select Rp-resistant seed varieties.",
+      "Monitor regional spore trapping and weather alerts.",
+      "Maintain adequate plant spacing for canopy ventilation."
+    ],
+    "fertilizer_applicability": "Rust is an obligate biotrophic pathogen that thrives on vigorously growing tissue. Fertilizer cannot cure rust. Maintain balanced soil fertility based on standard soil tests.",
+    "scientific_references": [
+      "University of Wisconsin Extension - Common Rust on Sweet Corn and Field Corn",
+      "Penn State Extension - Rust Diseases of Field Corn",
+      "CIMMYT - Field Guide to Maize Diseases"
+    ]
+  },
+  {
+    "id": "corn-northern-leaf-blight",
+    "raw_class": "Corn_(maize)___Northern_Leaf_Blight",
+    "crop": "Corn (Maize)",
+    "condition_name": "Northern Corn Leaf Blight (NCLB)",
+    "category": "Fungal",
+    "scientific_name": "Exserohilum turcicum (Setosphaeria turcica)",
+    "is_healthy": false,
+    "severity": "High",
+    "description": "Northern Corn Leaf Blight is a destructive foliar disease causing large, elongated blighted lesions capable of causing severe photosynthetic leaf area loss during grain fill.",
+    "symptoms": [
+      "Long, elliptical, cigar-shaped grayish-green to tan lesions (2.5 to 15 cm long).",
+      "Lesions not restricted by veins, with smooth rounded edges.",
+      "Under damp conditions, dark, olive-green sooty fungal sporulation develops within lesion centers."
+    ],
+    "possible_causes": [
+      "Survival of fungal mycelia and conidia on corn debris from previous harvests.",
+      "Moderate temperatures (18°C–27°C / 65°F–80°F) coupled with 6–18 hours of continuous leaf wetness.",
+      "Planting susceptible hybrids into unplowed corn stubble."
+    ],
+    "field_inspection": [
+      "Scout lower canopy first starting at V10 and continue through R2 (blister stage).",
+      "Check lesion dimensions and verify cigar shape to confirm NCLB over Gray Leaf Spot."
+    ],
+    "cultural_management": [
+      "Select hybrids with race-specific Ht genes or strong polygenic resistance.",
+      "Implement a minimum 1-year rotation to soybean, sorghum, or non-host legumes.",
+      "Incorporate infected residue through tillage in fields with recurring pressure where soil conservation permits."
+    ],
+    "biological_control": [
+      "Bio-fungicides containing Bacillus amyloliquefaciens or Trichoderma species show preventative suppression when used as part of integrated pest management."
+    ],
+    "chemical_management": [
+      "Fungicide intervention (QoI/strobilurin, DMI/triazole, or dual-mode premixes) should be evaluated if lesions appear before silking on third leaf below ear leaf on susceptible hybrids.",
+      "Comply with pre-harvest intervals (PHI) and application safety gear."
+    ],
+    "prevention": [
+      "Genetic resistance is the primary defense line.",
+      "Crop rotation and field sanitation to decrease initial inoculum levels."
+    ],
+    "fertilizer_applicability": "Fertilizers have no curative effect on NCLB lesions. Ensure adequate potassium (K) levels, as potassium deficiency has been linked to increased stalk rot vulnerability following leaf blight.",
+    "scientific_references": [
+      "Purdue Extension - Northern Corn Leaf Blight (BP-84-W)",
+      "Ohio State University Extension - Northern Corn Leaf Blight Management",
+      "USDA ARS - Maize Genetics and Pathogen Biology Research"
+    ]
+  },
+  {
+    "id": "corn-healthy",
+    "raw_class": "Corn_(maize)___healthy",
+    "crop": "Corn (Maize)",
+    "condition_name": "Healthy Corn Leaf",
+    "category": "Healthy",
+    "scientific_name": "Zea mays",
+    "is_healthy": true,
+    "severity": "None",
+    "description": "The corn foliage exhibits vibrant, uniform green coloration with intact vein architecture, consistent cuticle wax, and no visible fungal pustules, bacterial lesions, or insect damage.",
+    "symptoms": [
+      "Uniform deep green leaf blade with crisp, intact margins.",
+      "No necrotic or chlorotic spotting, pustules, or vein-delimited striping.",
+      "Healthy vascular bundle sheath and smooth leaf sheath attachment."
+    ],
+    "possible_causes": [
+      "Optimal plant genetics, balanced soil nutrient availability, and effective agronomic management.",
+      "Absence of foliar fungal spore loads or environmental conditions unfavorable for infection."
+    ],
+    "field_inspection": [
+      "Continue routine weekly scouting across key growth stages (V6, V12, VT/R1, and R3).",
+      "Check underside of leaves and whorls for emerging cutworms, fall armyworms, or corn borers."
+    ],
+    "cultural_management": [
+      "Maintain planned weed control and irrigation scheduling to avoid drought or waterlogging stress.",
+      "Keep equipment sanitized when moving between different agricultural plots."
+    ],
+    "biological_control": [
+      "Encourage beneficial arthropods such as lady beetles, lacewings, and predatory mites that control aphids and thrips."
+    ],
+    "chemical_management": [
+      "No chemical treatment is required. Prevent unnecessary preventative sprays to protect beneficial insect populations."
+    ],
+    "prevention": [
+      "Maintain sound crop rotation, hybrid selection, and balanced soil fertility programs."
+    ],
+    "fertilizer_applicability": "Apply nitrogen, phosphorus, and potassium according to yield goal and recent soil test analysis. Avoid late-season nitrogen surplus.",
+    "scientific_references": [
+      "Iowa State University Extension - Corn Growth and Development (PMR 1009)",
+      "University of Nebraska-Lincoln CropWatch - Corn Production Handbook"
+    ]
+  },
+  {
+    "id": "potato-early-blight",
+    "raw_class": "Potato___Early_blight",
+    "crop": "Potato",
+    "condition_name": "Early Blight",
+    "category": "Fungal",
+    "scientific_name": "Alternaria solani",
+    "is_healthy": false,
+    "severity": "Moderate to High",
+    "description": "Early Blight is a common foliar fungal disease affecting potatoes and tomatoes, characterized by distinctive target-board concentric rings primarily on older, senescing foliage.",
+    "symptoms": [
+      "Dark brown to black circular or angular spots exhibiting concentric rings resembling a target board.",
+      "Lesions usually surrounded by a narrow chlorotic (yellow) halo.",
+      "Lower leaves affected first; severely infected leaves turn brown, wither, and drop, exposing tubers to sunscald."
+    ],
+    "possible_causes": [
+      "Alternaria solani spores surviving in infected soil residues or solanaceous volunteer plants.",
+      "Alternating cycles of wet weather (rain, overhead irrigation, heavy dew) and dry, warm conditions (24°C–29°C / 75°F–85°F).",
+      "Nutritional or water stress, tuber bulking stress, or senescence predisposing leaves to infection."
+    ],
+    "field_inspection": [
+      "Inspect lower canopy leaves starting 5–6 weeks after emergence, particularly after flowering.",
+      "Distinguish from Late Blight: Early Blight lesions have distinct concentric rings and rarely form white mold on leaf undersides."
+    ],
+    "cultural_management": [
+      "Practice 3-year crop rotation with non-solanaceous crops (grasses, brassicas, corn).",
+      "Use drip irrigation or schedule overhead watering in early morning so canopy dries before evening.",
+      "Maintain adequate plant spacing for optimal canopy airflow."
+    ],
+    "biological_control": [
+      "Biofungicides containing Bacillus amyloliquefaciens (e.g., strain D747) or Reynoutria sachalinensis extract can suppress early disease development."
+    ],
+    "chemical_management": [
+      "Protectant fungicides (chlorothalonil, mancozeb) applied proactively before canopy closure provide primary defense.",
+      "In high pressure, rotate targeted systemic fungicides (SDHI, QoI, or AP classes) conforming to FRAC resistance guidelines."
+    ],
+    "prevention": [
+      "Plant certified, disease-free seed tubers.",
+      "Minimize plant stress through uniform irrigation and balanced nutrition.",
+      "Destroy potato cull piles and volunteer solanaceous weeds near the field."
+    ],
+    "fertilizer_applicability": "Early Blight attacks stressed or nitrogen-deficient potato plants more aggressively. Maintain optimal nitrogen and potassium levels via petiole nitrate testing. However, fertilizer cannot cure established lesions.",
+    "scientific_references": [
+      "University of Idaho Extension - Potato Early Blight Management (CIS 1060)",
+      "Cornell University Extension - Potato Early Blight Factsheet",
+      "University of Florida IFAS - Alternaria Diseases of Potato"
+    ]
+  },
+  {
+    "id": "potato-late-blight",
+    "raw_class": "Potato___Late_blight",
+    "crop": "Potato",
+    "condition_name": "Late Blight",
+    "category": "Oomycete",
+    "scientific_name": "Phytophthora infestans",
+    "is_healthy": false,
+    "severity": "Critical / Emergency",
+    "description": "Late Blight is a catastrophic oomycete disease responsible for the historic Irish Potato Famine. Under favorable cool, damp conditions, it can destroy an entire potato crop within days.",
+    "symptoms": [
+      "Irregular, water-soaked, dark green to brown/black lesions on leaves and stems.",
+      "Delicate, white cottony/downy fungal-like growth visible on the underside of infected leaves during humid morning hours.",
+      "Rapid wilting, browning, and foul-smelling decay of the whole canopy; stems develop dark brown necrotic girdling lesions."
+    ],
+    "possible_causes": [
+      "Phytophthora infestans oomycete airborne sporangia transported miles by wind from infected fields, cull piles, or volunteer potatoes.",
+      "Cool temperatures (10°C–21°C / 50°F–70°F) accompanied by high relative humidity (>90%) and rain/fog/heavy dew.",
+      "Infected seed tubers carrying latent mycelium into the planting season."
+    ],
+    "field_inspection": [
+      "Scout low-lying, damp, or sheltered field areas daily when late blight weather warnings are active.",
+      "Check leaf undersides in the early morning for diagnostic white sporulation around lesion margins."
+    ],
+    "cultural_management": [
+      "Eradicate all cull piles and volunteer potatoes before emergence; bury or compost thoroughly.",
+      "Plant only certified disease-free seed tubers.",
+      "Harvest only when vines have been completely dead for at least 2 weeks to prevent tuber inoculation during digging."
+    ],
+    "biological_control": [
+      "Copper formulations (copper hydroxide/sulfate) are approved in organic systems as protectants, but require preventative application ahead of infection events."
+    ],
+    "chemical_management": [
+      "This is an emergency crop threat. Apply registered translaminar/systemic oomycete fungicides (e.g., cymoxanil, mandipropamid, fluopicolide, propamocarb) upon first confirmation or disease forecast trigger.",
+      "Never spray curatively without tank-mixing protectants to inhibit resistance emergence."
+    ],
+    "prevention": [
+      "Consult regional Late Blight Decision Support Systems (e.g., BlightCast, USABlight).",
+      "Select resistant cultivars where commercially available."
+    ],
+    "fertilizer_applicability": "Fertilizers are completely ineffective against Late Blight. Excess nitrogen prolongs succulent vegetative growth, expanding the disease-vulnerable canopy window.",
+    "scientific_references": [
+      "Cornell University - USABlight Late Blight Management Portal",
+      "UC IPM - Potato Late Blight Management Guidelines",
+      "European Association for Potato Research (EAPR) - Phytophthora infestans Protocols"
+    ]
+  },
+  {
+    "id": "potato-healthy",
+    "raw_class": "Potato___healthy",
+    "crop": "Potato",
+    "condition_name": "Healthy Potato Leaf",
+    "category": "Healthy",
+    "scientific_name": "Solanum tuberosum",
+    "is_healthy": true,
+    "severity": "None",
+    "description": "Healthy potato foliage displaying vigorous compound leaves, bright green color, smooth leaflet surfaces, and absence of blight lesions or aphid infestation.",
+    "symptoms": [
+      "Pinnately compound leaves with rich, even green coloration.",
+      "No water-soaked spots, target-board concentric rings, or necrotic margins.",
+      "Clean stems with sturdy turgor and active terminal growth."
+    ],
+    "possible_causes": [
+      "Certified seed tuber stock, effective preventative hygiene, balanced soil fertility, and ideal moisture management."
+    ],
+    "field_inspection": [
+      "Conduct regular weekly scouting through flowering and tuber bulking.",
+      "Monitor for Colorado potato beetle larvae, leafhoppers, and aphids on leaf undersides."
+    ],
+    "cultural_management": [
+      "Maintain consistent hilling to protect developing tubers from sunlight exposure and blight spore wash-in.",
+      "Manage irrigation with soil moisture probes to prevent root saturation and water stress."
+    ],
+    "biological_control": [
+      "Preserve natural predators such as spined soldier bugs, predatory stink bugs, and lady beetles."
+    ],
+    "chemical_management": [
+      "No chemical treatment is indicated. Avoid unnecessary broad-spectrum insecticide sprays that trigger mite or aphid flare-ups."
+    ],
+    "prevention": [
+      "Continue standard rotational intervals and certified seed protocols."
+    ],
+    "fertilizer_applicability": "Maintain recommended nutrient levels based on pre-planting soil tests and in-season petiole sap analysis.",
+    "scientific_references": [
+      "University of Idaho - Potato Production Guide",
+      "Wageningen University & Research - Potato Agrosystem Insights"
+    ]
+  },
+  {
+    "id": "tomato-bacterial-spot",
+    "raw_class": "Tomato___Bacterial_spot",
+    "crop": "Tomato",
+    "condition_name": "Bacterial Spot",
+    "category": "Bacterial",
+    "scientific_name": "Xanthomonas perforans / Xanthomonas vesicatoria",
+    "is_healthy": false,
+    "severity": "High",
+    "description": "Bacterial Spot is a devastating bacterial infection of tomato and pepper causing foliar blighting, defoliation, blossom drop, and unmarketable spotted fruit.",
+    "symptoms": [
+      "Small (less than 3 mm), dark brown to black water-soaked circular spots on leaves.",
+      "Lesions often surrounded by a prominent yellow halo; centers may dry up and tear away (shot-hole appearance).",
+      "Severe infections cause leaves to turn brown, die, and hang on the stem (scorch-like effect).",
+      "Small raised scab-like dark spots with white halos develop on green fruit."
+    ],
+    "possible_causes": [
+      "Seed-borne Xanthomonas bacteria or contaminated transplants.",
+      "Splashing water from overhead irrigation or driving rainstorms.",
+      "High temperatures (24°C–30°C / 75°F–86°F) combined with relative humidity above 85%."
+    ],
+    "field_inspection": [
+      "Scout both field transplants and seedlings in nurseries.",
+      "Differentiate from Septoria leaf spot: bacterial spot lesions lack the tiny black pycnidia speckles found in Septoria centers."
+    ],
+    "cultural_management": [
+      "Purchase only certified, disease-free seed tested for Xanthomonas; use hot water seed treatment (50°C for 25 min).",
+      "Never work in wet fields or handle foliage when dew is present.",
+      "Rotate out of solanaceous crops for at least 2 seasons.",
+      "Utilize drip or trickle irrigation rather than overhead sprinklers."
+    ],
+    "biological_control": [
+      "Bacteriophage treatments (AgriPhage) specific to Xanthomonas strains applied preventative in early evening.",
+      "Bacillus subtilis and Bacillus amyloliquefaciens foliar sprays demonstrate partial preventative suppression."
+    ],
+    "chemical_management": [
+      "Fixed copper bactericides tank-mixed with mancozeb (which enhances copper ion solubility and helps overcome copper-tolerant strains).",
+      "Plant defense activators like acibenzolar-S-methyl (Actigard) induce systemic acquired resistance (SAR)."
+    ],
+    "prevention": [
+      "Disinfect greenhouse surfaces, stakes, and pruning shears with quaternary ammonium or 10% bleach.",
+      "Select tolerant varieties where available."
+    ],
+    "fertilizer_applicability": "Fertilizers are not bactericides. High nitrogen fertilization produces lush foliage that is more susceptible to bacterial invasion through open stomata. Rely on soil-test calibrated nutrition.",
+    "scientific_references": [
+      "University of Florida IFAS - Bacterial Spot of Tomato (PP-73)",
+      "Cornell Vegetable MD Online - Bacterial Spot of Tomato and Pepper",
+      "UC IPM - Tomato Bacterial Spot Management"
+    ]
+  },
+  {
+    "id": "tomato-early-blight",
+    "raw_class": "Tomato___Early_blight",
+    "crop": "Tomato",
+    "condition_name": "Early Blight",
+    "category": "Fungal",
+    "scientific_name": "Alternaria linariae (Alternaria solani)",
+    "is_healthy": false,
+    "severity": "Moderate to High",
+    "description": "Early Blight is an omnipresent foliar and stem disease of tomatoes across home gardens and commercial operations, reducing leaf area and inducing fruit collar rot.",
+    "symptoms": [
+      "Brown to black circular spots developing concentric rings like a tree cross-section or archery target.",
+      "Lesions surrounded by broad yellow chlorotic margins that coalesce across the leaf blade.",
+      "Infection begins on oldest lower leaves and progresses upwards; stems may develop dark sunken cankers (collar rot)."
+    ],
+    "possible_causes": [
+      "Alternaria spores overwintering in un-decomposed tomato vines and weeds (e.g., black nightshade).",
+      "Frequent rain, heavy morning dew, or splashing overhead irrigation.",
+      "Temperatures around 24°C–29°C (75°F–85°F)."
+    ],
+    "field_inspection": [
+      "Inspect lower canopy branches starting 3–4 weeks after field transplanting.",
+      "Look for distinctive concentric bullseye rings in circular lesions."
+    ],
+    "cultural_management": [
+      "Prune and stake tomato plants to elevate foliage 12–18 inches above soil level.",
+      "Apply organic straw or plastic mulch to create a physical barrier preventing soil splash onto lower leaves.",
+      "Prune infected lower leaves promptly and dispose away from the field.",
+      "Rotate crops away from tomatoes, peppers, and eggplants for 3 years."
+    ],
+    "biological_control": [
+      "Biofungicides based on Streptomyces lydicus (Actinovate) or Bacillus amyloliquefaciens (Serenade ASO) applied as preventative foliar sprays."
+    ],
+    "chemical_management": [
+      "Preventative protectant sprays with chlorothalonil, mancozeb, or copper octanoate.",
+      "Systemic fungicides (e.g., azoxystrobin, difenoconazole, fluxapyroxad) applied according to local disease forecasting models."
+    ],
+    "prevention": [
+      "Plant certified early-blight tolerant cultivars (e.g., Mountain Supreme, Defiant PhR, Iron Lady).",
+      "Employ drip irrigation exclusively."
+    ],
+    "fertilizer_applicability": "Plants deficient in nitrogen or potassium exhibit accelerated leaf senescence, becoming significantly more vulnerable to Alternaria invasion. Maintain balanced soil fertility, but do not attempt to cure lesions with fertilizer.",
+    "scientific_references": [
+      "North Carolina State University Extension - Early Blight of Tomato",
+      "University of Maryland Extension - Early Blight on Tomato in the Home Garden",
+      "Ohio State University Extension - Early Blight of Potato and Tomato"
+    ]
+  },
+  {
+    "id": "tomato-late-blight",
+    "raw_class": "Tomato___Late_blight",
+    "crop": "Tomato",
+    "condition_name": "Late Blight",
+    "category": "Oomycete",
+    "scientific_name": "Phytophthora infestans",
+    "is_healthy": false,
+    "severity": "Critical / Emergency",
+    "description": "Late Blight on tomatoes is a devastating water-mold disease that can destroy foliage, stems, and entire crops in cool, rainy weather within 7–10 days.",
+    "symptoms": [
+      "Large, irregular water-soaked pale green or dark brown lesions rapidly expanding across leaflets.",
+      "White fungal-like fuzzy growth (sporangiophores) on leaf undersides in high humidity or early mornings.",
+      "Stems turn dark brown/greasy; green fruit develops large, firm, golden-brown leathery rot."
+    ],
+    "possible_causes": [
+      "Wind-transported Phytophthora infestans sporangia originating from infected commercial fields or unmanaged potato cull piles.",
+      "Prolonged periods of cloud cover, fog, and temperatures between 15°C–22°C (60°F–72°F) with leaf wetness >10 hours.",
+      "Infected volunteer solanaceous weeds."
+    ],
+    "field_inspection": [
+      "Check fields at least twice weekly during cool, overcast, damp spells.",
+      "Inspect upper and middle canopy where airborne spores land, then examine leaf undersides for white sporulation."
+    ],
+    "cultural_management": [
+      "Remove and bag heavily infected plants immediately; do not compost in open piles.",
+      "Maximize row spacing and orient rows parallel to prevailing winds for rapid foliage drying.",
+      "Strictly avoid overhead irrigation."
+    ],
+    "biological_control": [
+      "Preventative copper-based compounds (copper sulfate, copper hydroxide) provide organic protection when applied before spore deposition."
+    ],
+    "chemical_management": [
+      "Emergency application of specific oomycete fungicides (mandipropamid, cyazofamid, fluopicolide, cymoxanil) immediately upon disease advisory alerts.",
+      "Tank mix with protectant fungicides (chlorothalonil or mancozeb) to mitigate resistance risks."
+    ],
+    "prevention": [
+      "Choose late-blight resistant cultivars possessing Ph-2 and Ph-3 resistance genes (e.g., Mountain Merit, Defiant, Jasper).",
+      "Monitor regional pest warning networks."
+    ],
+    "fertilizer_applicability": "Fertilizers have zero efficacy against Late Blight. High nitrogen fertilizer increases canopy density and delays drying, worsening disease severity.",
+    "scientific_references": [
+      "Cornell University Extension - Late Blight on Tomato (Vegetable MD)",
+      "University of Massachusetts Amherst Extension - Tomato Late Blight Management",
+      "USABlight Decision Support System Guidelines"
+    ]
+  },
+  {
+    "id": "tomato-leaf-mold",
+    "raw_class": "Tomato___Leaf_Mold",
+    "crop": "Tomato",
+    "condition_name": "Leaf Mold",
+    "category": "Fungal",
+    "scientific_name": "Passalora fulva (Fulvia fulva / Cladosporium fulvum)",
+    "is_healthy": false,
+    "severity": "Moderate",
+    "description": "Tomato Leaf Mold is primarily a high tunnel and greenhouse disease, flourishing in warm, humid microclimates with stagnant air circulation.",
+    "symptoms": [
+      "Pale green to distinct yellowish chlorotic blotches on the upper surface of older leaves.",
+      "Olive-green to velvety brown mold growth directly underneath the yellow blotches on the lower leaf surface.",
+      "Infected leaves curl, wither, turn brown, and drop prematurely, causing defoliation."
+    ],
+    "possible_causes": [
+      "Passalora fulva conidia surviving on greenhouse wooden structures, tools, or infected crop debris.",
+      "High relative humidity (>85%) combined with temperatures between 21°C–24°C (70°F–75°F).",
+      "Inadequate ventilation and tight plant spacing in protected agriculture."
+    ],
+    "field_inspection": [
+      "Examine lower leaves inside high tunnels or greenhouses, flipping leaves over to spot diagnostic velvety olive patches.",
+      "Differentiate from powdery mildew: Leaf Mold produces olive-brown velvety growth on undersides, not white powdery patches on tops."
+    ],
+    "cultural_management": [
+      "Provide active ventilation with exhaust fans and horizontal airflow fans to keep relative humidity below 80%.",
+      "Heat high tunnels slightly at night to prevent condensation on foliage.",
+      "Increase plant spacing and prune lower suckers to open the canopy."
+    ],
+    "biological_control": [
+      "Biofungicides containing Bacillus subtilis, Bacillus pumilus, or bio-sulfur can suppress leaf mold if applied early."
+    ],
+    "chemical_management": [
+      "Copper formulations, chlorothalonil, or cyazofamid applied as preventative sprays under high humidity conditions.",
+      "Always verify greenhouse registration status before applying any chemical."
+    ],
+    "prevention": [
+      "Select resistant tomato cultivars bearing Cf resistance genes (e.g., Cf-9, Cf-5).",
+      "Sanitize high tunnel structures with hydrogen dioxide or sanitizing agents between production cycles."
+    ],
+    "fertilizer_applicability": "Leaf mold cannot be managed through fertilizer. Maintain balanced potassium to nitrogen ratios to encourage strong cell walls.",
+    "scientific_references": [
+      "University of Minnesota Extension - Tomato Leaf Mold in High Tunnels",
+      "Purdue Extension - Management of Tomato Leaf Mold in High Tunnels",
+      "Penn State Extension - Tomato Leaf Mold"
+    ]
+  },
+  {
+    "id": "tomato-septoria-leaf-spot",
+    "raw_class": "Tomato___Septoria_leaf_spot",
+    "crop": "Tomato",
+    "condition_name": "Septoria Leaf Spot",
+    "category": "Fungal",
+    "scientific_name": "Septoria lycopersici",
+    "is_healthy": false,
+    "severity": "Moderate to High",
+    "description": "Septoria Leaf Spot is one of the most common and damaging foliar diseases of tomatoes in warm, wet summer climates, causing extensive defoliation from the ground upward.",
+    "symptoms": [
+      "Numerous small (1.5 to 3 mm), circular spots with dark brown margins and sunken grayish-white or tan centers.",
+      "Tiny black speckles (pycnidia - fungal fruiting bodies) distinctly visible inside the center of mature spots under a 10x hand lens.",
+      "Leaves rapidly yellow, dry up, and drop, exposing ripening tomatoes to sunscald."
+    ],
+    "possible_causes": [
+      "Fungal pycnidia overwintering on tomato crop refuse, horse nettle, or nightshade weeds.",
+      "Water splash from rain or overhead sprinkler irrigation dispersing conidia upward.",
+      "Warm, wet weather with temperatures ranging from 20°C–25°C (68°F–77°F) and leaf wetness."
+    ],
+    "field_inspection": [
+      "Inspect lower leaves right above the soil mulch layer early in the season.",
+      "Use a hand magnifier to look for the tiny black pepper-like pycnidia within the lesion centers (key distinction from Bacterial Spot)."
+    ],
+    "cultural_management": [
+      "Stake and cage plants, pruning lower foliage up to 18 inches off the ground.",
+      "Apply 2–3 inches of clean organic straw mulch or black plastic mulch to suppress rain splash.",
+      "Remove infected bottom leaves at the first sign of spotting.",
+      "Rotate fields away from solanaceous crops for a minimum of 2 years."
+    ],
+    "biological_control": [
+      "Foliar sprays of Trichoderma harzianum or Bacillus amyloliquefaciens applied preventatively show partial suppression in bio-control trials."
+    ],
+    "chemical_management": [
+      "Protectant fungicides (chlorothalonil, mancozeb, copper) applied at 7–10 day intervals starting at transplant establishment.",
+      "Rotate with systemic strobilurin or triazole fungicides during periods of persistent rainfall."
+    ],
+    "prevention": [
+      "Thoroughly clean up and till or compost tomato vines at season end.",
+      "Eradicate nightshade weed species around field perimeters."
+    ],
+    "fertilizer_applicability": "Fertilizers have no curative effect on Septoria. Adequate soil potassium and phosphorus help plants tolerate defoliation stress, but excessive nitrogen accelerates canopy moisture retention.",
+    "scientific_references": [
+      "Missouri Botanical Garden - Septoria Leaf Spot of Tomato",
+      "Cornell University Extension - Septoria Leaf Spot (Vegetable MD)",
+      "Penn State Extension - Septoria Leaf Spot on Tomatoes"
+    ]
+  },
+  {
+    "id": "tomato-spider-mites",
+    "raw_class": "Tomato___Spider_mites Two-spotted_spider_mite",
+    "crop": "Tomato",
+    "condition_name": "Two-Spotted Spider Mite Damage",
+    "category": "Pest",
+    "scientific_name": "Tetranychus urticae",
+    "is_healthy": false,
+    "severity": "Moderate to High",
+    "description": "Two-spotted spider mites are microscopic arachnid pests that pierce plant cell walls and suck out cell contents, causing characteristic chlorotic stippling and webbing under hot, dry conditions.",
+    "symptoms": [
+      "Fine, pale yellow or white speckling (stippling) on the upper surface of leaves.",
+      "Delicate silken webbing visible on leaf undersides, leaf axils, and branch tips in heavy infestations.",
+      "Leaves turn bronze or grayish-brown, dry out, become brittle, and drop off; plants exhibit severe decline."
+    ],
+    "possible_causes": [
+      "Hot, dry, and dusty microclimate conditions (temperatures >30°C / 86°F with low humidity).",
+      "Overuse of broad-spectrum synthetic insecticides (e.g., pyrethroids) that eliminate natural predatory mites.",
+      "Over-fertilization with nitrogen resulting in high leaf amino acid concentrations that boost mite reproduction."
+    ],
+    "field_inspection": [
+      "Hold a white sheet of paper under suspect foliage and firmly tap the branch; look for tiny crawling specks.",
+      "Examine leaf undersides with a 10x–20x hand lens for eight-legged mites with two distinct dark lateral body spots and clear round eggs."
+    ],
+    "cultural_management": [
+      "Hose down dusty field roadways; dust reduces natural predator efficiency.",
+      "Overhead misting or water spraying under leaves can disrupt spider mite webbing and reduce populations.",
+      "Remove and destroy severely infested individual plants to prevent colony spread."
+    ],
+    "biological_control": [
+      "Release commercially reared predatory mites (Phytoseiulus persimilis, Neoseiulus californicus, or Amblyseius andersoni) at the very first sign of stippling.",
+      "Conserve native beneficials like minute pirate bugs (Orius), green lacewings, and Stethorus punctillum lady beetles."
+    ],
+    "chemical_management": [
+      "Apply insecticidal soaps or horticultural oils (e.g., neem oil, mineral oil) ensuring thorough coverage of leaf undersides.",
+      "Selective miticides/acaricides (e.g., bifenazate, abamectin, spiromesifen) reserved for heavy outbreaks, rotating modes of action (IRAC groups) to prevent rapid mite resistance."
+    ],
+    "prevention": [
+      "Avoid broad-spectrum chemical sprays early in the season.",
+      "Regularly scout greenhouse and field edges during hot spells."
+    ],
+    "fertilizer_applicability": "High soluble nitrogen fertilization significantly increases spider mite fecundity and accelerates colony population explosions. Avoid excessive nitrogen applications.",
+    "scientific_references": [
+      "UC IPM - Two-Spotted Spider Mite on Tomato",
+      "University of Florida IFAS - Twospotted Spider Mite Management (EENY-150)",
+      "North Carolina State Extension - Spider Mites in Greenhouse and Field Crops"
+    ]
+  },
+  {
+    "id": "tomato-target-spot",
+    "raw_class": "Tomato___Target_Spot",
+    "crop": "Tomato",
+    "condition_name": "Target Spot",
+    "category": "Fungal",
+    "scientific_name": "Corynespora cassiicola",
+    "is_healthy": false,
+    "severity": "Moderate to High",
+    "description": "Target Spot is a warm-weather foliar and fruit disease of tomatoes causing dark brown lesions that resemble targets, frequently confused with early blight.",
+    "symptoms": [
+      "Small, pinpoint water-soaked spots that enlarge into circular to irregular brown lesions with concentric rings.",
+      "Lesion centers frequently become pale brown to whitish and can drop out, leaving ragged holes.",
+      "Fruit lesions are sunken, circular, and dark with olive-brown sporulation."
+    ],
+    "possible_causes": [
+      "Fungal survival on old crop residues and broadleaf weed hosts in warm regions.",
+      "Warm temperatures (24°C–32°C / 75°F–90°F) and relative humidity exceeding 90%.",
+      "Overhead irrigation and dense canopy microclimates."
+    ],
+    "field_inspection": [
+      "Inspect middle and upper canopy; unlike Early Blight which strictly ascends from the bottom, Target Spot can develop throughout the canopy.",
+      "Differentiate from Early Blight: Target Spot lesions tend to have darker borders and more irregular edges."
+    ],
+    "cultural_management": [
+      "Prune excess foliage to improve sunlight penetration and air movement.",
+      "Destroy and bury volunteer solanaceous weeds around production zones.",
+      "Switch to drip irrigation to prevent wetting foliage."
+    ],
+    "biological_control": [
+      "Preventative applications of biofungicides containing Bacillus amyloliquefaciens or Reynoutria sachalinensis extract."
+    ],
+    "chemical_management": [
+      "Preventative applications of chlorothalonil, mancozeb, or copper compounds.",
+      "Under high disease pressure, rotate with SDHI fungicides (fluxapyroxad) or strobilurins according to label instructions."
+    ],
+    "prevention": [
+      "Rotate out of solanaceous and cucurbit host crops for at least 2 seasons.",
+      "Avoid planting adjacent to older infected tomato or pepper blocks."
+    ],
+    "fertilizer_applicability": "Fertilizers are not fungicides. Maintain balanced soil fertility based on regular soil analyses.",
+    "scientific_references": [
+      "University of Florida IFAS - Target Spot of Tomato (PP-257)",
+      "Auburn University Extension - Target Spot of Tomato",
+      "CABI Compendium - Corynespora cassiicola Datasheet"
+    ]
+  },
+  {
+    "id": "tomato-yellow-leaf-curl-virus",
+    "raw_class": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "crop": "Tomato",
+    "condition_name": "Tomato Yellow Leaf Curl Virus (TYLCV)",
+    "category": "Viral",
+    "scientific_name": "Tomato yellow leaf curl virus (Begomovirus)",
+    "is_healthy": false,
+    "severity": "Critical",
+    "description": "TYLCV is an economically devastating begomovirus transmitted persistently by the silverleaf whitefly (Bemisia tabaci), capable of arresting plant growth and causing 100% yield loss when infection occurs early.",
+    "symptoms": [
+      "Severe upward curling and cupping of leaflet margins.",
+      "Interveinal chlorosis (yellowing) with leaflets becoming notably smaller and stunted.",
+      "Severe plant stunting, bushy erect growth, and complete abortion of flowers (no fruit set)."
+    ],
+    "possible_causes": [
+      "Feeding by viruliferous whiteflies (Bemisia tabaci / sweetpotato whitefly).",
+      "Warm semi-arid or subtropical weather promoting large whitefly population explosions.",
+      "Introduction of infected nursery transplants."
+    ],
+    "field_inspection": [
+      "Scout young top leaves for upward cupping and bright yellowing margins.",
+      "Shake top shoots to check for clouds of tiny white adult whiteflies fluttering off leaf undersides.",
+      "Install yellow sticky cards around field perimeters to track whitefly migration."
+    ],
+    "cultural_management": [
+      "Plant only certified TYLCV-resistant or tolerant hybrid tomato varieties (possessing Ty-1, Ty-2, or Ty-3 genes).",
+      "Use UV-reflective (silver) plastic mulches to deter whiteflies from landing on young seedlings.",
+      "Install 50-mesh fine insect exclusion netting on greenhouse and nursery side-vents.",
+      "Rogue out and destroy symptomatic plants immediately early in the season to stop secondary spread."
+    ],
+    "biological_control": [
+      "Conserve and release natural whitefly parasites like Encarsia formosa and Eretmocerus eremicus wasps.",
+      "Apply entomopathogenic fungi (Beauveria bassiana, Cordyceps fumosorosea) to reduce nymphal whitefly counts."
+    ],
+    "chemical_management": [
+      "Viruses cannot be cured with pesticides. Chemical intervention targets the insect vector (whitefly).",
+      "Use systemic insecticidal drenches (neonicotinoids or diamides) at transplanting, or foliar insect growth regulators (buprofezin, pyriproxyfen) when nymph thresholds are met."
+    ],
+    "prevention": [
+      "Establish a mandatory 2-month host-free crop break between seasons to collapse local whitefly virus reservoirs.",
+      "Eradicate weed reservoirs such as nightshade, mallow, and jimsonweed."
+    ],
+    "fertilizer_applicability": "Fertilizers cannot cure or reverse viral infections. Applying extra fertilizer will not restore fruit set on infected stunted vines and wastes inputs.",
+    "scientific_references": [
+      "University of Florida IFAS - Tomato Yellow Leaf Curl Virus (EENY-422)",
+      "UC IPM - Tomato Yellow Leaf Curl Management Guidelines",
+      "FAO - Integrated Management of TYLCV in the Mediterranean and Middle East"
+    ]
+  },
+  {
+    "id": "tomato-mosaic-virus",
+    "raw_class": "Tomato___Tomato_mosaic_virus",
+    "crop": "Tomato",
+    "condition_name": "Tomato Mosaic Virus (ToMV)",
+    "category": "Viral",
+    "scientific_name": "Tomato mosaic virus (Tobamovirus)",
+    "is_healthy": false,
+    "severity": "High",
+    "description": "Tomato Mosaic Virus is an extremely stable tobamovirus that spreads mechanically through hands, tools, and clothing, surviving for years in dry plant matter and seed coats.",
+    "symptoms": [
+      "Mottling of leaves with alternating light green and dark green mosaic patterns.",
+      "Distorted, blistered, or puckered leaflets; some leaves develop a narrow 'shoestring' or fern-like appearance.",
+      "Overall plant stunting and internal browning (brown wall) or uneven blotchy ripening of fruit."
+    ],
+    "possible_causes": [
+      "Mechanical transmission during pruning, tying, trellising, or handling.",
+      "Contaminated seed coats or infected root debris from previous crops.",
+      "Transmission by workers who use tobacco products without hand disinfection."
+    ],
+    "field_inspection": [
+      "Scout top growing tips for mottled light/dark green mosaic patterns.",
+      "Look for strap-like narrow leaves and stunted internodes."
+    ],
+    "cultural_management": [
+      "Plant certified virus-free seed or heat-treated seed (70°C for 2–4 days).",
+      "Workers must wash hands with soap and water or non-fat milk solution before handling plants.",
+      "Dip pruning tools in 10% trisodium phosphate (TSP) or 20% non-fat dry milk between plants.",
+      "Rogue out and incinerate infected plants immediately; do not leave in field."
+    ],
+    "biological_control": [
+      "No direct biological control exists for tobamoviruses once inside the plant.",
+      "Plant growth-promoting rhizobacteria (PGPR) have been researched for induced systemic resistance (ISR)."
+    ],
+    "chemical_management": [
+      "There are no chemical viricides. Insecticides are not effective because ToMV does not require an insect vector for transmission."
+    ],
+    "prevention": [
+      "Grow ToMV-resistant cultivars (designated by 'T' or 'ToMV' in seed catalogs, possessing the Tm-2 or Tm-2^2 resistance gene).",
+      "Avoid smoking or handling tobacco prior to working in tomato crops."
+    ],
+    "fertilizer_applicability": "Fertilizer cannot treat viral infections. Avoid excessive nitrogen, which can accentuate vegetative mosaic distortion without restoring yield.",
+    "scientific_references": [
+      "Cornell Vegetable MD Online - Tomato Mosaic Virus and Tobacco Mosaic Virus",
+      "UC IPM - Tomato Mosaic Management",
+      "University of Minnesota Extension - Tomato Mosaic Virus"
+    ]
+  },
+  {
+    "id": "tomato-healthy",
+    "raw_class": "Tomato___healthy",
+    "crop": "Tomato",
+    "condition_name": "Healthy Tomato Leaf",
+    "category": "Healthy",
+    "scientific_name": "Solanum lycopersicum",
+    "is_healthy": true,
+    "severity": "None",
+    "description": "Healthy tomato foliage showing strong compound leaves with characteristic aroma, uniform rich green color, prominent venation, clean trichomes, and absence of pathogens or pest stippling.",
+    "symptoms": [
+      "Uniform vibrant green leaflets with regular serrated margins.",
+      "No necrotic spotting, mosaic mottling, upward cupping, or powdery sporulation.",
+      "Strong vegetative turgor, clean glandular hairs, and healthy floral truss development."
+    ],
+    "possible_causes": [
+      "Certified clean seed/transplants, optimal greenhouse/field environmental controls, and diligent Integrated Pest Management."
+    ],
+    "field_inspection": [
+      "Continue routine weekly scouting of both upper and lower canopy.",
+      "Monitor blossom clusters for blossom-end rot prevention and check for hornworms or aphids."
+    ],
+    "cultural_management": [
+      "Maintain consistent drip irrigation to prevent moisture fluctuations associated with blossom-end rot and fruit cracking.",
+      "Suckle/prune side shoots systematically to focus energy on primary fruit trusses.",
+      "Keep soil mulched to prevent future fungal spore splash."
+    ],
+    "biological_control": [
+      "Foster natural enemies such as green lacewing larvae, syrphid fly larvae, and parasitoid wasps."
+    ],
+    "chemical_management": [
+      "No chemical sprays required. Avoid preventative prophylactic chemical treatments to conserve beneficial insects."
+    ],
+    "prevention": [
+      "Continue adherence to sound crop rotation, clean trellising, and hygienic pruning practices."
+    ],
+    "fertilizer_applicability": "Supply balanced N-P-K and supplemental calcium/magnesium according to petiole analysis and fruit development stage. Ensure adequate calcium uptake through uniform watering.",
+    "scientific_references": [
+      "University of California Agricultural and Natural Resources - Tomato Production in California",
+      "North Carolina State University Extension - Commercial Tomato Production"
+    ]
+  }
+]

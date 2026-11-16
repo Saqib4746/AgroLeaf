@@ -1,0 +1,33 @@
+# Node & Frontend
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+.pnpm-store/
+.pnpm-debug.log*
+
+# Python & ML
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+.venv
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+eggs/
+*.egg-info/
+.installed.cfg
+*.egg
+temp_test/
+*.onnx.data
+*.temp
+
+# IDEs & System
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

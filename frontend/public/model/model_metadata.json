@@ -1,0 +1,44 @@
+{
+  "project": "AgroLeaf AI",
+  "model": "MobileNetV2",
+  "image_size": [
+    224,
+    224
+  ],
+  "input_dtype": "float32",
+  "input_pixel_range": [
+    0,
+    255
+  ],
+  "color_mode": "RGB",
+  "preprocessing": "Embedded in Keras model",
+  "class_count": 17,
+  "classes": [
+    "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot",
+    "Corn_(maize)___Common_rust_",
+    "Corn_(maize)___Northern_Leaf_Blight",
+    "Corn_(maize)___healthy",
+    "Potato___Early_blight",
+    "Potato___Late_blight",
+    "Potato___healthy",
+    "Tomato___Bacterial_spot",
+    "Tomato___Early_blight",
+    "Tomato___Late_blight",
+    "Tomato___Leaf_Mold",
+    "Tomato___Septoria_leaf_spot",
+    "Tomato___Spider_mites Two-spotted_spider_mite",
+    "Tomato___Target_Spot",
+    "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "Tomato___Tomato_mosaic_virus",
+    "Tomato___healthy"
+  ],
+  "training_samples": 14001,
+  "validation_samples": 3002,
+  "test_samples": 3007,
+  "test_accuracy": 0.923511803150177,
+  "test_loss": 0.2213732749223709,
+  "dataset_source": "https://huggingface.co/datasets/Jackieeeeee/plantvillage-raw-color-7f7ecc7/resolve/main/plantvillage_raw_color_7f7ecc7.zip",
+  "dataset_sha256": "e42ff35f0124d2faa4d72ca8c9f292398c7b9984440d377a89dd42dbf5ba859b",
+  "split_method": "Per-class group split using filename-derived grouping; official leaf-group verification pending",
+  "limitations": "PlantVillage classification only. Field reliability and unknown-input rejection require separate validation."
+}
