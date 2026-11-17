@@ -201,7 +201,7 @@ async def predict_leaf(
     file: UploadFile = File(...),
     crop_filter: Optional[str] = Query(None, description="Optional crop context filter: All, Potato, Tomato, Corn")
 ):
-    if not file.content_type.startswith("image/"):
+    if file.content_type and not file.content_type.startswith("image/"):
         raise HTTPException(status_code=400, detail="Uploaded file is not a valid image.")
 
     content = await file.read()
