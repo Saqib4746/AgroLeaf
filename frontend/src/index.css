@@ -17,21 +17,8 @@
     radial-gradient(at 50% 80%, rgba(74, 222, 128, 0.06) 0px, transparent 50%);
 }
 
-.dark .bg-botanical-mesh {
-  background-color: #080f0a;
-  background-image: 
-    radial-gradient(at 15% 15%, rgba(34, 197, 94, 0.12) 0px, transparent 50%),
-    radial-gradient(at 85% 10%, rgba(2, 119, 182, 0.12) 0px, transparent 50%),
-    radial-gradient(at 50% 80%, rgba(21, 128, 61, 0.15) 0px, transparent 50%);
-}
-
 .bg-pattern-leaves {
   background-image: radial-gradient(rgba(22, 101, 52, 0.06) 1px, transparent 1px);
-  background-size: 24px 24px;
-}
-
-.dark .bg-pattern-leaves {
-  background-image: radial-gradient(rgba(34, 197, 94, 0.12) 1px, transparent 1px);
   background-size: 24px 24px;
 }
 

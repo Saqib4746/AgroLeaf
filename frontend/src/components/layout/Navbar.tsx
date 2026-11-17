@@ -71,7 +71,7 @@ export const Navbar: React.FC<NavbarProps> = ({
 
   return (
     <header
-      className={`sticky top-0 z-40 bg-white/95 dark:bg-[#080f0a]/95 backdrop-blur-md border-b border-forest-100 dark:border-forest-900/60 transition-transform duration-300 ease-in-out ${
+      className={`sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-forest-100 transition-transform duration-300 ease-in-out ${
         isVisible ? 'translate-y-0 shadow-sm' : '-translate-y-full shadow-none'
       }`}
     >
@@ -85,10 +85,10 @@ export const Navbar: React.FC<NavbarProps> = ({
             </div>
             <div>
               <div className="flex items-center space-x-1.5">
-                <span className="font-extrabold text-base sm:text-xl tracking-tight text-gray-900 dark:text-white">AgroLeaf</span>
-                <span className="bg-forest-100 dark:bg-forest-900/70 text-forest-800 dark:text-emerald-300 text-[10px] sm:text-xs font-bold px-1.5 py-0.5 rounded border border-forest-200 dark:border-forest-700">AI</span>
+                <span className="font-extrabold text-base sm:text-xl tracking-tight text-gray-900">AgroLeaf</span>
+                <span className="bg-forest-100 text-forest-800 text-[10px] sm:text-xs font-bold px-1.5 py-0.5 rounded border border-forest-200">AI</span>
               </div>
-              <p className="text-[9px] sm:text-[10px] text-gray-500 dark:text-gray-400 font-medium tracking-wide uppercase">Crop Health & Pest Detection</p>
+              <p className="text-[9px] sm:text-[10px] text-gray-500 font-medium tracking-wide uppercase">Crop Health & Pest Detection</p>
             </div>
           </Link>
 
@@ -103,11 +103,11 @@ export const Navbar: React.FC<NavbarProps> = ({
                   to={item.path}
                   className={`flex items-center space-x-2 px-3 py-2 rounded-xl text-xs lg:text-sm font-semibold transition-all duration-150 ${
                     active
-                      ? 'bg-forest-50 dark:bg-forest-950/80 text-forest-800 dark:text-emerald-300 shadow-xs border border-forest-200/80 dark:border-forest-800 font-bold'
-                      : 'text-gray-600 dark:text-gray-300 hover:text-forest-700 dark:hover:text-emerald-400 hover:bg-gray-50 dark:hover:bg-slate-900/70'
+                      ? 'bg-forest-50 text-forest-800 shadow-xs border border-forest-200/80 font-bold'
+                      : 'text-gray-600 hover:text-forest-700 hover:bg-gray-50'
                   }`}
                 >
-                  <Icon className={`w-4 h-4 ${active ? 'text-forest-700 dark:text-emerald-400' : 'text-gray-400 dark:text-gray-500'}`} />
+                  <Icon className={`w-4 h-4 ${active ? 'text-forest-700' : 'text-gray-400'}`} />
                   <span>{item.label}</span>
                 </Link>
               );
@@ -134,9 +134,9 @@ export const Navbar: React.FC<NavbarProps> = ({
             {/* Engine Status Pill (Desktop only) */}
             <div 
               title={useBackendApi ? 'Inference via Python FastAPI Server' : 'Inference running locally in-browser via WebAssembly'}
-              className="hidden lg:flex items-center space-x-2 px-2.5 py-1 rounded-full text-xs font-medium border bg-emerald-50 dark:bg-emerald-950/40 text-forest-800 dark:text-emerald-300 border-forest-200 dark:border-forest-800"
+              className="hidden lg:flex items-center space-x-2 px-2.5 py-1 rounded-full text-xs font-medium border bg-emerald-50 text-forest-800 border-forest-200"
             >
-              <Cpu className="w-3.5 h-3.5 text-forest-600 dark:text-emerald-400 animate-pulse" />
+              <Cpu className="w-3.5 h-3.5 text-forest-600 animate-pulse" />
               <span>{useBackendApi ? 'API Server' : 'Browser WASM'}</span>
               <span className={`w-2 h-2 rounded-full ${isModelReady ? 'bg-emerald-500' : 'bg-amber-400'}`} />
             </div>
@@ -153,7 +153,7 @@ export const Navbar: React.FC<NavbarProps> = ({
         </div>
 
         {/* Mobile View: Direct Nav Strip (No hamburger menu - visible directly like Web View & Facebook) */}
-        <div className="md:hidden border-t border-gray-100 dark:border-forest-950/80 py-1.5 overflow-x-auto no-scrollbar flex items-center space-x-1.5 px-0.5">
+        <div className="md:hidden border-t border-gray-100 py-1.5 overflow-x-auto no-scrollbar flex items-center space-x-1.5 px-0.5">
           {navItems.map((item) => {
             const Icon = item.icon;
             const active = isActive(item.path);
@@ -164,10 +164,10 @@ export const Navbar: React.FC<NavbarProps> = ({
                 className={`flex items-center space-x-1.5 px-2.5 py-1.5 rounded-xl text-xs font-semibold shrink-0 transition-all ${
                   active
                     ? 'bg-forest-700 text-white shadow-xs font-bold'
-                    : 'text-gray-600 dark:text-gray-300 hover:text-gray-900 dark:hover:text-white bg-gray-50 dark:bg-slate-900/90 border border-gray-200/60 dark:border-slate-800'
+                    : 'text-gray-600 hover:text-gray-900 bg-gray-50 border border-gray-200/60'
                 }`}
               >
-                <Icon className={`w-3.5 h-3.5 ${active ? 'text-emerald-300' : 'text-gray-500 dark:text-gray-400'}`} />
+                <Icon className={`w-3.5 h-3.5 ${active ? 'text-emerald-300' : 'text-gray-500'}`} />
                 <span>{item.label}</span>
               </Link>
             );

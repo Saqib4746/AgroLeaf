@@ -2,7 +2,6 @@ import React, { useState, useEffect } from 'react';
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import { Navbar } from './components/layout/Navbar';
 import { Footer } from './components/layout/Footer';
-import { FloatingThemeToggle } from './components/common/FloatingThemeToggle';
 import { HomePage } from './pages/HomePage';
 import { ScannerPage } from './pages/ScannerPage';
 import { LibraryPage } from './pages/LibraryPage';
@@ -23,7 +22,7 @@ export function App() {
 
   return (
     <Router>
-      <div className="flex flex-col min-h-screen bg-[#f8faf9] dark:bg-[#080f0a] text-gray-900 dark:text-gray-100 font-sans transition-colors duration-300">
+      <div className="flex flex-col min-h-screen bg-[#f8faf9] text-gray-900 font-sans">
         <Navbar
           useBackendApi={useBackendApi}
           setUseBackendApi={setUseBackendApi}
@@ -51,7 +50,6 @@ export function App() {
         </main>
 
         <Footer />
-        <FloatingThemeToggle />
       </div>
     </Router>
   );
