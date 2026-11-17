@@ -1,17 +1,16 @@
 import React from 'react';
-import { AlertTriangle, HelpCircle, Camera, CheckCircle2 } from 'lucide-react';
+import { AlertTriangle, Camera, CheckCircle2 } from 'lucide-react';
 import { ImageQualityAssessment } from '../../types';
 
 interface UncertaintyBannerProps {
   notice?: string;
   imageQuality?: ImageQualityAssessment;
-  confidenceScore: number;
+  confidenceScore?: number;
 }
 
 export const UncertaintyBanner: React.FC<UncertaintyBannerProps> = ({
   notice,
   imageQuality,
-  confidenceScore,
 }) => {
   return (
     <div className="bg-amber-50 border-2 border-amber-300 rounded-2xl p-5 shadow-sm text-amber-950 mb-6">
@@ -22,16 +21,16 @@ export const UncertaintyBanner: React.FC<UncertaintyBannerProps> = ({
         <div className="space-y-2 flex-1">
           <div className="flex items-center justify-between">
             <h3 className="font-bold text-base text-amber-900 flex items-center space-x-2">
-              <span>Uncertainty Advisory: Low Diagnostic Confidence</span>
+              <span>Photo Clarity Advisory</span>
             </h3>
-            <span className="text-xs font-mono font-semibold bg-amber-200/60 text-amber-900 px-2 py-0.5 rounded-full">
-              Confidence: {(confidenceScore * 100).toFixed(1)}%
+            <span className="text-xs font-bold bg-amber-200/80 text-amber-900 px-2.5 py-1 rounded-full">
+              Clearer Photo Needed
             </span>
           </div>
 
           <p className="text-sm font-medium leading-relaxed text-amber-900">
             {notice ||
-              'Unable to identify this condition confidently. Please upload a clearer photograph or consult an agricultural specialist.'}
+              'Unable to identify this condition clearly. Please capture a closer, steady photograph or consult an agricultural specialist.'}
           </p>
 
           {/* Quality check alerts if any */}

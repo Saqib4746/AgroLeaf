@@ -139,14 +139,14 @@ export const HomePage: React.FC = () => {
                 {/* Live Diagnostic Metrics */}
                 <div className="space-y-3 pt-1">
                   <div className="flex justify-between items-center text-xs">
-                    <span className="text-gray-500 font-medium">Confidence Score</span>
-                    <span className="font-mono font-bold text-forest-800 text-sm">94.8%</span>
-                  </div>
-                  <div className="w-full h-2 bg-gray-100 rounded-full overflow-hidden">
-                    <div className="w-[94.8%] h-full bg-forest-600 rounded-full" />
+                    <span className="text-gray-500 font-medium">Diagnostic Status</span>
+                    <span className="font-bold text-forest-800 text-xs px-2.5 py-0.5 bg-forest-50 border border-forest-100 rounded-full flex items-center space-x-1.5">
+                      <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
+                      <span>Identified Condition</span>
+                    </span>
                   </div>
 
-                  <div className="grid grid-cols-2 gap-2 pt-2">
+                  <div className="grid grid-cols-2 gap-2 pt-1">
                     <div className="p-2.5 rounded-xl bg-gray-50 border border-gray-100 text-left">
                       <span className="text-[10px] text-gray-400 font-bold block uppercase">Pathogen</span>
                       <span className="text-xs font-bold text-gray-800">Alternaria linariae</span>
@@ -196,7 +196,7 @@ export const HomePage: React.FC = () => {
             </div>
             <h3 className="text-lg font-bold text-gray-900">Neural Network Inference</h3>
             <p className="text-xs sm:text-sm text-gray-600 leading-relaxed">
-              The MobileNetV2 model executes directly in your browser via WebAssembly, calculating real softmax class probabilities and entropy in under 100ms.
+              The MobileNetV2 model executes directly in your browser via WebAssembly, identifying leaf health conditions and pathogens in under 100ms.
             </p>
           </div>
 

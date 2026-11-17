@@ -132,7 +132,7 @@ export const FieldAssessmentPage: React.FC = () => {
     setAssessmentResult({
       prediction: pred,
       summary: `Field evaluation for ${crop} at '${growthStage}' stage. Estimated affected canopy coverage: ${affectedPct}%. ${
-        pred ? `Neural model flagged: ${pred.predicted_condition} (${pred.confidence_percentage}% confidence).` : 'Visual symptoms logged.'
+        pred ? `Foliage diagnosis: ${pred.predicted_condition}.` : 'Visual symptoms logged.'
       }`,
       actionPlan,
     });
@@ -423,8 +423,8 @@ export const FieldAssessmentPage: React.FC = () => {
                   <h4 className="text-lg font-bold text-forest-900">{assessmentResult.prediction.predicted_condition}</h4>
                   <p className="text-xs text-gray-500 italic">{assessmentResult.prediction.condition_details?.scientific_name}</p>
                 </div>
-                <span className="text-xl font-mono font-bold text-forest-800">
-                  {assessmentResult.prediction.confidence_percentage}%
+                <span className="text-xs font-bold px-3 py-1 bg-forest-100 text-forest-800 rounded-full border border-forest-200">
+                  Diagnosis Identified
                 </span>
               </div>
             </div>

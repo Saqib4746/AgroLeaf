@@ -11,14 +11,12 @@ import {
   ShieldCheck, 
   FlaskConical,
   Filter,
-  BarChart3,
   BookOpen
 } from 'lucide-react';
 import { LeafDropzone } from '../components/scanner/LeafDropzone';
 import { InferenceProgress } from '../components/scanner/InferenceProgress';
 import { ResultOverview } from '../components/results/ResultOverview';
 import { UncertaintyBanner } from '../components/common/UncertaintyBanner';
-import { AlternativesChart } from '../components/results/AlternativesChart';
 import { ManagementTabs } from '../components/results/ManagementTabs';
 import { PrintReportModal } from '../components/results/PrintReportModal';
 import { runPrediction, preloadModel } from '../services/modelInference';
@@ -256,12 +254,11 @@ export const ScannerPage: React.FC<ScannerPageProps> = ({
             </button>
           </div>
 
-          {/* Uncertainty banner if confidence is low */}
+          {/* Uncertainty banner if clarity is low */}
           {result.is_uncertain && (
             <UncertaintyBanner
               notice={result.uncertainty_notice}
               imageQuality={result.image_quality}
-              confidenceScore={result.confidence_score}
             />
           )}
 
@@ -273,21 +270,7 @@ export const ScannerPage: React.FC<ScannerPageProps> = ({
             isSaved={isSaved}
           />
 
-          {/* 2. Top Alternative Predictions Ranking Chart */}
-          {result.alternatives && result.alternatives.length > 0 && (
-            <div className="bg-white rounded-3xl p-6 sm:p-8 border border-forest-100 shadow-card space-y-4">
-              <div className="flex items-center space-x-2 text-forest-800 font-extrabold text-base sm:text-lg border-b border-gray-100 pb-3">
-                <BarChart3 className="w-5 h-5 text-forest-600" />
-                <span>Alternative Class Probability Distribution</span>
-              </div>
-              <p className="text-xs text-gray-500">
-                Shows the top neural network candidate rankings across the 17 trained disease categories.
-              </p>
-              <AlternativesChart alternatives={result.alternatives} />
-            </div>
-          )}
-
-          {/* 3. Comprehensive Scientific Management & Care Tabs */}
+          {/* 2. Comprehensive Scientific Management & Care Tabs */}
           {result.condition_details && (
             <div className="bg-white rounded-3xl p-6 sm:p-8 border border-forest-100 shadow-card space-y-4">
               <div className="flex items-center space-x-2 text-forest-800 font-extrabold text-base sm:text-lg border-b border-gray-100 pb-3">

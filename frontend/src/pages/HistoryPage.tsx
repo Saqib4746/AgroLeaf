@@ -14,7 +14,6 @@ import {
 import { getScanHistory, deleteScanById, clearAllScanHistory } from '../services/historyStorage';
 import { ScanHistoryItem } from '../types';
 import { ResultOverview } from '../components/results/ResultOverview';
-import { AlternativesChart } from '../components/results/AlternativesChart';
 import { ManagementTabs } from '../components/results/ManagementTabs';
 
 export const HistoryPage: React.FC = () => {
@@ -121,10 +120,6 @@ export const HistoryPage: React.FC = () => {
 
           <ResultOverview result={selectedScan.result} isSaved={true} />
 
-          {selectedScan.result.alternatives && (
-            <AlternativesChart alternatives={selectedScan.result.alternatives} />
-          )}
-
           {selectedScan.result.condition_details && (
             <ManagementTabs condition={selectedScan.result.condition_details} />
           )}
@@ -203,8 +198,8 @@ export const HistoryPage: React.FC = () => {
                         {item.predicted_condition}
                       </h3>
 
-                      <p className="text-[11px] text-gray-400 font-mono">
-                        {new Date(item.timestamp).toLocaleDateString()} • {item.confidence_percentage}% confidence
+                      <p className="text-[11px] text-gray-500 font-medium">
+                        {new Date(item.timestamp).toLocaleDateString()} • {item.is_healthy ? 'Healthy Leaf' : 'Pathogen Detected'}
                       </p>
                     </div>
                   </div>

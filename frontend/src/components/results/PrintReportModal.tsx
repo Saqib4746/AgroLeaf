@@ -70,9 +70,9 @@ export const PrintReportModal: React.FC<PrintReportModalProps> = ({ result, onCl
               <p className="font-extrabold text-base text-forest-900">{result.predicted_condition}</p>
             </div>
             <div>
-              <span className="text-[10px] font-bold text-gray-500 uppercase tracking-wider">Model Confidence</span>
-              <p className="font-extrabold text-base text-gray-900 font-mono">
-                {result.confidence_percentage}% {result.is_uncertain && '(Uncertain)'}
+              <span className="text-[10px] font-bold text-gray-500 uppercase tracking-wider">Diagnostic Status</span>
+              <p className="font-extrabold text-base text-gray-900">
+                {result.is_uncertain ? 'Inconclusive / Photo Clarity Advisory' : (result.is_healthy ? 'Healthy Foliage' : 'Identified')}
               </p>
             </div>
           </div>
@@ -145,8 +145,8 @@ export const PrintReportModal: React.FC<PrintReportModalProps> = ({ result, onCl
               </span>
               <div className="flex flex-wrap gap-2 text-xs">
                 {result.alternatives.slice(0, 3).map((alt, idx) => (
-                  <span key={idx} className="bg-gray-100 px-2 py-1 rounded text-gray-700">
-                    {alt.condition_name}: {(alt.probability * 100).toFixed(1)}%
+                  <span key={idx} className="bg-gray-100 px-2 py-1 rounded text-gray-700 font-medium">
+                    {alt.condition_name}
                   </span>
                 ))}
               </div>

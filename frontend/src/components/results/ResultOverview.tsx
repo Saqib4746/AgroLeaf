@@ -34,7 +34,6 @@ export const ResultOverview: React.FC<ResultOverviewProps> = ({
   isSaved,
 }) => {
   const isHealthy = result.is_healthy;
-  const conf = result.confidence_percentage;
   const cond = result.condition_details;
 
   // Category Color Map
@@ -159,36 +158,25 @@ export const ResultOverview: React.FC<ResultOverviewProps> = ({
                   : cond?.description || 'A leaf health condition was identified by genuine MobileNetV2 neural classification.'}
               </p>
 
-              {/* Confidence Meter Bar */}
-              <div className="bg-white/80 p-3.5 rounded-2xl border border-gray-200/80 shadow-xs max-w-xl space-y-2">
-                <div className="flex items-center justify-between text-xs font-extrabold text-gray-800">
-                  <div className="flex items-center space-x-1.5">
-                    <ShieldCheck className="w-4 h-4 text-forest-700" />
-                    <span>AI Model Confidence:</span>
-                    <span className={`px-2 py-0.5 rounded-md text-white font-mono ${
-                      conf >= 85 ? 'bg-emerald-600' : conf >= 65 ? 'bg-amber-600' : 'bg-red-600'
-                    }`}>
-                      {conf.toFixed(1)}%
-                    </span>
-                  </div>
-                  <span className="text-gray-500 font-mono text-[11px]">
-                    (Score: {result.confidence_score.toFixed(4)})
+              {/* Diagnosis Status Bar */}
+              <div className="bg-white/90 p-3.5 rounded-2xl border border-gray-200/80 shadow-xs max-w-xl flex flex-wrap items-center justify-between gap-2">
+                <div className="flex items-center space-x-2">
+                  <ShieldCheck className="w-5 h-5 text-forest-700" />
+                  <span className="text-xs font-bold text-gray-800">Diagnostic Status:</span>
+                  <span className={`px-2.5 py-0.5 rounded-full text-xs font-bold flex items-center space-x-1.5 ${
+                    isHealthy 
+                      ? 'bg-emerald-100 text-emerald-800 border border-emerald-200' 
+                      : 'bg-amber-100 text-amber-900 border border-amber-200'
+                  }`}>
+                    <span className={`w-2 h-2 rounded-full ${isHealthy ? 'bg-emerald-600' : 'bg-amber-600'}`} />
+                    <span>{isHealthy ? 'Healthy Plant Foliage' : 'Condition Identified'}</span>
                   </span>
                 </div>
 
-                <div className="w-full bg-gray-200 h-2.5 rounded-full overflow-hidden">
-                  <div 
-                    className={`h-full rounded-full transition-all duration-700 ${
-                      conf >= 85 ? 'bg-emerald-600' : conf >= 65 ? 'bg-amber-500' : 'bg-red-500'
-                    }`}
-                    style={{ width: `${Math.min(100, Math.max(5, conf))}%` }}
-                  />
-                </div>
-
-                <div className="flex items-center justify-between text-[11px] text-gray-500">
-                  <span>Engine: {result.inference_source === 'browser_wasm' ? 'Browser WASM' : 'Python API'}</span>
-                  <span>Latency: {result.inference_time_ms} ms</span>
-                  <span>Shannon Entropy: {result.entropy.toFixed(2)}</span>
+                <div className="flex items-center space-x-2 text-[11px] text-gray-500 font-medium">
+                  <span>Engine: {result.inference_source === 'browser_wasm' ? 'Browser (On-Device)' : 'Python Cloud'}</span>
+                  <span>•</span>
+                  <span>{result.inference_time_ms} ms</span>
                 </div>
               </div>
 
