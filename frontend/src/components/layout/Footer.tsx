@@ -22,6 +22,20 @@ export const Footer: React.FC = () => {
               <ShieldCheck className="w-4 h-4 text-forest-600" />
               <span>Tested on 3,007 Held-Out Samples</span>
             </div>
+
+            {/* NanStack Creator Badge */}
+            <div className="pt-1">
+              <a
+                href="https://www.nanstack.tech"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center space-x-2 px-3 py-1.5 rounded-xl bg-forest-50 hover:bg-forest-100/80 border border-forest-200/80 text-forest-900 text-xs font-bold transition group"
+              >
+                <span className="text-gray-500 font-normal">Developed by</span>
+                <span className="text-forest-700 group-hover:text-forest-900 font-extrabold">NanStack</span>
+                <ExternalLink className="w-3.5 h-3.5 text-forest-600 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+              </a>
+            </div>
           </div>
 
           {/* Quick Nav */}
@@ -62,9 +76,21 @@ export const Footer: React.FC = () => {
           </div>
         </div>
 
-        <div className="mt-8 pt-6 border-t border-gray-100 flex flex-col sm:flex-row items-center justify-between text-xs text-gray-400">
-          <p>© {new Date().getFullYear()} AgroLeaf AI. Built for agricultural researchers, crop advisors, and growers.</p>
-          <div className="flex space-x-4 mt-2 sm:mt-0">
+        <div className="mt-8 pt-6 border-t border-gray-100 flex flex-col sm:flex-row items-center justify-between text-xs text-gray-500 gap-4">
+          <p className="flex items-center flex-wrap gap-1">
+            <span>© {new Date().getFullYear()} AgroLeaf AI. Developed by</span>
+            <a 
+              href="https://www.nanstack.tech" 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              className="font-bold text-forest-700 hover:text-forest-900 underline underline-offset-2 inline-flex items-center gap-1"
+            >
+              <span>NanStack</span>
+              <ExternalLink className="w-3 h-3 inline" />
+            </a>
+            <span>(www.nanstack.tech)</span>
+          </p>
+          <div className="flex items-center space-x-3 text-gray-400 text-[11px]">
             <span>PlantVillage Dataset</span>
             <span>•</span>
             <span>MobileNetV2 ONNX</span>

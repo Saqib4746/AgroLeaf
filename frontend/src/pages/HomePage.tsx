@@ -12,7 +12,8 @@ import {
   Bug,
   Trees,
   Layers,
-  Award
+  Award,
+  ExternalLink
 } from 'lucide-react';
 
 export const HomePage: React.FC = () => {
@@ -305,6 +306,33 @@ export const HomePage: React.FC = () => {
               Scientifically separates fertilizer needs from disease control. Advises against excessive nitrogen that accelerates fungal and mite outbreaks.
             </p>
           </div>
+        </div>
+      </section>
+
+      {/* DEVELOPED BY NANSTACK CALLOUT */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="bg-gradient-to-r from-forest-900 via-forest-800 to-forest-950 rounded-3xl p-8 sm:p-10 text-white shadow-xl relative overflow-hidden flex flex-col md:flex-row items-center justify-between gap-6 border border-forest-700/50">
+          <div className="space-y-2 text-center md:text-left z-10">
+            <span className="text-xs font-bold text-emerald-400 uppercase tracking-wider">
+              Engineering & Development
+            </span>
+            <h3 className="text-2xl sm:text-3xl font-extrabold tracking-tight">
+              Developed by NanStack
+            </h3>
+            <p className="text-sm text-gray-300 max-w-xl font-medium leading-relaxed">
+              AgroLeaf AI was engineered by NanStack — building cutting-edge artificial intelligence, agricultural computer vision, and high-performance web systems.
+            </p>
+          </div>
+
+          <a
+            href="https://www.nanstack.tech"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="z-10 px-6 py-3.5 rounded-2xl bg-white hover:bg-emerald-50 text-forest-900 font-extrabold text-sm sm:text-base flex items-center space-x-2 shadow-lg hover:shadow-xl transition-all shrink-0 group"
+          >
+            <span>Visit www.nanstack.tech</span>
+            <ExternalLink className="w-4 h-4 text-forest-700 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+          </a>
         </div>
       </section>
     </div>

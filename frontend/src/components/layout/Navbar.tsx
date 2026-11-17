@@ -10,7 +10,8 @@ import {
   Cpu, 
   Menu, 
   X,
-  ShieldCheck
+  ShieldCheck,
+  ExternalLink
 } from 'lucide-react';
 
 interface NavbarProps {
@@ -79,6 +80,19 @@ export const Navbar: React.FC<NavbarProps> = ({
 
           {/* Right Controls: Engine Badge & Settings */}
           <div className="hidden lg:flex items-center space-x-3">
+            {/* Developed by NanStack Link */}
+            <a
+              href="https://www.nanstack.tech"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center space-x-1.5 px-2.5 py-1 rounded-full text-xs font-semibold bg-gray-50 hover:bg-forest-50 text-gray-700 hover:text-forest-800 border border-gray-200 transition"
+              title="Developed by NanStack (www.nanstack.tech)"
+            >
+              <span className="text-gray-400 font-normal text-[11px]">by</span>
+              <span className="font-bold text-forest-700">NanStack</span>
+              <ExternalLink className="w-3 h-3 text-forest-600" />
+            </a>
+
             {/* Engine Status Pill */}
             <div 
               title={useBackendApi ? 'Inference via Python FastAPI Server' : 'Inference running locally in-browser via WebAssembly'}
@@ -141,6 +155,23 @@ export const Navbar: React.FC<NavbarProps> = ({
             <div className="text-xs font-semibold text-forest-700 bg-forest-50 px-2 py-0.5 rounded border border-forest-200">
               {useBackendApi ? 'API Mode' : 'WASM Active'}
             </div>
+          </div>
+          <div className="pt-2">
+            <a
+              href="https://www.nanstack.tech"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center justify-between p-2 rounded-lg text-xs font-bold text-gray-700 hover:text-forest-800 bg-gray-50 hover:bg-forest-50 border border-gray-100 transition"
+            >
+              <span className="flex items-center space-x-1.5">
+                <span className="text-gray-400 font-normal">Developed by</span>
+                <span className="text-forest-700 font-extrabold">NanStack</span>
+              </span>
+              <span className="text-[11px] text-gray-400 font-normal flex items-center gap-1">
+                <span>www.nanstack.tech</span>
+                <ExternalLink className="w-3 h-3 text-forest-600" />
+              </span>
+            </a>
           </div>
         </div>
       )}

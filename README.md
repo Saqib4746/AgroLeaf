@@ -1,5 +1,7 @@
 # AgroLeaf AI — Intelligent Plant Health & Pest Detection System
 
+> **Developed by [NanStack](https://www.nanstack.tech)** ([www.nanstack.tech](https://www.nanstack.tech))
+
 [![Accuracy](https://img.shields.io/badge/Test%20Accuracy-92.35%25-brightgreen)](docs/model_evaluation.md)
 [![Macro F1](https://img.shields.io/badge/Macro%20F1-89.86%25-green)](docs/model_evaluation.md)
 [![Model](https://img.shields.io/badge/Architecture-MobileNetV2-blue)](ml/train_model.py)
