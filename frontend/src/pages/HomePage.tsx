@@ -12,8 +12,7 @@ import {
   Bug,
   Trees,
   Layers,
-  Award,
-  ExternalLink
+  Award
 } from 'lucide-react';
 
 export const HomePage: React.FC = () => {
@@ -306,43 +305,6 @@ export const HomePage: React.FC = () => {
               Scientifically separates fertilizer needs from disease control. Advises against excessive nitrogen that accelerates fungal and mite outbreaks.
             </p>
           </div>
-        </div>
-      </section>
-
-      {/* DEVELOPED BY NANSTACK CALLOUT (NanStack Brand Theme) */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="bg-gradient-to-br from-[#001833] via-[#002855] to-[#004b87] rounded-3xl p-8 sm:p-10 text-white shadow-xl relative overflow-hidden flex flex-col md:flex-row items-center justify-between gap-6 border-2 border-[#0077b6]/40">
-          <div className="flex flex-col sm:flex-row items-center gap-6 text-center sm:text-left z-10">
-            <div className="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl bg-white p-2.5 shadow-md shrink-0 flex items-center justify-center">
-              <img
-                src="/nanstack-logo.png"
-                alt="NanStack"
-                className="w-full h-full object-contain"
-              />
-            </div>
-            <div className="space-y-2">
-              <span className="text-xs font-bold text-[#38bdf8] uppercase tracking-wider flex items-center justify-center sm:justify-start space-x-1.5">
-                <Sparkles className="w-3.5 h-3.5 text-[#38bdf8]" />
-                <span>Engineering & Development</span>
-              </span>
-              <h3 className="text-2xl sm:text-3xl font-extrabold tracking-tight text-white">
-                Developed by NanStack
-              </h3>
-              <p className="text-xs sm:text-sm text-gray-200 max-w-xl font-medium leading-relaxed">
-                AgroLeaf AI was engineered by NanStack — building cutting-edge artificial intelligence, agricultural computer vision, and high-performance full-stack web applications.
-              </p>
-            </div>
-          </div>
-
-          <a
-            href="https://www.nanstack.tech"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="z-10 px-6 py-3.5 rounded-2xl bg-[#0077b6] hover:bg-[#0096c7] text-white font-extrabold text-sm sm:text-base flex items-center space-x-2.5 shadow-lg shadow-[#0077b6]/40 hover:shadow-xl transition-all shrink-0 border border-[#38bdf8]/40 group"
-          >
-            <span>Visit www.nanstack.tech</span>
-            <ExternalLink className="w-4 h-4 text-[#e0f2fe] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
-          </a>
         </div>
       </section>
     </div>
