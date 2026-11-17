@@ -7,7 +7,9 @@ import {
   Sparkles, 
   Zap,
   ArrowRight,
-  RefreshCw
+  RefreshCw,
+  ChevronDown,
+  ChevronUp
 } from 'lucide-react';
 import { validateImageFile } from '../../services/imageValidation';
 import { LiveCameraModal } from './LiveCameraModal';
@@ -152,6 +154,7 @@ export const LeafDropzone: React.FC<LeafDropzoneProps> = ({ onImageSelected, isL
   const [isCameraOpen, setIsCameraOpen] = useState(false);
   const [selectedCropCategory, setSelectedCropCategory] = useState<'All' | 'Corn' | 'Potato' | 'Tomato'>('All');
   const [isSampleLoading, setIsSampleLoading] = useState(false);
+  const [showAllSamples, setShowAllSamples] = useState(false);
   const fileInputRef = useRef<HTMLInputElement>(null);
 
   const handleFileProcess = (file: File) => {
@@ -232,6 +235,8 @@ export const LeafDropzone: React.FC<LeafDropzoneProps> = ({ onImageSelected, isL
   const filteredSamples = SAMPLE_LEAVES.filter(
     (s) => selectedCropCategory === 'All' || s.crop === selectedCropCategory
   );
+
+  const displayedSamples = showAllSamples ? filteredSamples : filteredSamples.slice(0, 3);
 
   return (
     <div className="space-y-6">
@@ -386,7 +391,7 @@ export const LeafDropzone: React.FC<LeafDropzoneProps> = ({ onImageSelected, isL
 
         {/* Real Leaf Cards Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 pt-1">
-          {filteredSamples.map((sample) => (
+          {displayedSamples.map((sample) => (
             <button
               key={sample.id}
               type="button"
@@ -443,6 +448,29 @@ export const LeafDropzone: React.FC<LeafDropzoneProps> = ({ onImageSelected, isL
             </button>
           ))}
         </div>
+
+        {/* See More / Show Less Toggle Button */}
+        {filteredSamples.length > 3 && (
+          <div className="pt-2 flex justify-center">
+            <button
+              type="button"
+              onClick={() => setShowAllSamples(!showAllSamples)}
+              className="inline-flex items-center justify-center space-x-2 px-5 py-2.5 rounded-2xl bg-forest-50 hover:bg-forest-100 text-forest-800 text-xs font-bold transition-all border border-forest-200/80 shadow-xs hover:shadow-sm active:scale-98"
+            >
+              {showAllSamples ? (
+                <>
+                  <span>Show Fewer Samples</span>
+                  <ChevronUp className="w-4 h-4 text-forest-700" />
+                </>
+              ) : (
+                <>
+                  <span>See More Leaf Samples ({filteredSamples.length - 3} more)</span>
+                  <ChevronDown className="w-4 h-4 text-forest-700" />
+                </>
+              )}
+            </button>
+          </div>
+        )}
       </div>
     </div>
   );
