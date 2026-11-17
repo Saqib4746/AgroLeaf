@@ -22,6 +22,15 @@
   background-size: 24px 24px;
 }
 
+/* Hide scrollbar for clean mobile horizontal tabs */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
 /* Print Specific Rules for Field Reports */
 @media print {
   nav, footer, .no-print {
