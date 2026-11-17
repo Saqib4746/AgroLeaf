@@ -55,7 +55,6 @@ export const Footer: React.FC = () => {
               <li><Link to="/library" className="hover:text-forest-700 transition">Crop Health Library</Link></li>
               <li><Link to="/field-assessment" className="hover:text-forest-700 transition">Field Assessment Tool</Link></li>
               <li><Link to="/history" className="hover:text-forest-700 transition">Scan History</Link></li>
-              <li><Link to="/evaluation" className="hover:text-forest-700 transition">Model Metrics & Confusion Matrix</Link></li>
             </ul>
           </div>
 

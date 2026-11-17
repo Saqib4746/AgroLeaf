@@ -312,10 +312,6 @@ def create_user_manual():
             Paragraph("<b>🕒 Scan History</b>", styles['TableCell']),
             Paragraph("Your personal logbook of past scans. View past diagnoses, review care instructions, or print PDF reports.", styles['TableCell'])
         ],
-        [
-            Paragraph("<b>📊 Benchmarks</b>", styles['TableCell']),
-            Paragraph("Academic evaluation data demonstrating 92.3% diagnostic accuracy on field benchmark datasets.", styles['TableCell'])
-        ],
     ]
     t_nav = Table(nav_data, colWidths=[120, 384])
     t_nav.setStyle(TableStyle([

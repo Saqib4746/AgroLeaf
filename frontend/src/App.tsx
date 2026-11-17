@@ -7,7 +7,6 @@ import { ScannerPage } from './pages/ScannerPage';
 import { LibraryPage } from './pages/LibraryPage';
 import { FieldAssessmentPage } from './pages/FieldAssessmentPage';
 import { HistoryPage } from './pages/HistoryPage';
-import { ModelEvaluationPage } from './pages/ModelEvaluationPage';
 import { preloadModel, isModelReady } from './services/modelInference';
 
 export function App() {
@@ -44,7 +43,7 @@ export function App() {
             <Route path="/library" element={<LibraryPage />} />
             <Route path="/field-assessment" element={<FieldAssessmentPage />} />
             <Route path="/history" element={<HistoryPage />} />
-            <Route path="/evaluation" element={<ModelEvaluationPage />} />
+            <Route path="/evaluation" element={<Navigate to="/" replace />} />
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
         </main>

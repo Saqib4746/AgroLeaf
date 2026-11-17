@@ -260,13 +260,13 @@ export const HomePage: React.FC = () => {
             <div className="pt-4 flex flex-col sm:flex-row items-center justify-between gap-4 border-t border-forest-800 text-xs text-emerald-200">
               <div className="flex items-center space-x-2">
                 <Award className="w-4 h-4 text-emerald-400" />
-                <span>Overall Benchmark: 92.35% Test Accuracy • 89.86% Macro F1 Score</span>
+                <span>Verified Agricultural Foliage Protection • 17 Disease & Crop Categories</span>
               </div>
               <Link
-                to="/evaluation"
+                to="/scan"
                 className="text-white hover:text-emerald-300 font-bold flex items-center space-x-1.5 underline underline-offset-4"
               >
-                <span>View Full Confusion Matrix & Training Metrics</span>
+                <span>Diagnose Plant Leaf</span>
                 <ArrowRight className="w-3.5 h-3.5" />
               </Link>
             </div>

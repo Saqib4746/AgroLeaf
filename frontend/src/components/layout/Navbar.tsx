@@ -6,7 +6,6 @@ import {
   BookOpen, 
   ClipboardList, 
   History, 
-  BarChart3, 
   Cpu, 
   ExternalLink 
 } from 'lucide-react';
@@ -31,7 +30,6 @@ export const Navbar: React.FC<NavbarProps> = ({
     { label: 'Health Library', path: '/library', icon: BookOpen },
     { label: 'Field Assessment', path: '/field-assessment', icon: ClipboardList },
     { label: 'Scan History', path: '/history', icon: History },
-    { label: 'Model Metrics', path: '/evaluation', icon: BarChart3 },
   ];
 
   const isActive = (p: string) => location.pathname === p;
