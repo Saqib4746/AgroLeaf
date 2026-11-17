@@ -4,7 +4,6 @@
   "installCommand": "cd frontend && npx pnpm@9 install --frozen-lockfile",
   "buildCommand": "cd frontend && npx pnpm@9 run build",
   "outputDirectory": "frontend/dist",
-  "cleanUrls": true,
   "rewrites": [
     {
       "source": "/model/(.*)",
@@ -17,6 +16,14 @@
     {
       "source": "/wasm/(.*)",
       "destination": "/wasm/$1"
+    },
+    {
+      "source": "/samples/(.*)",
+      "destination": "/samples/$1"
+    },
+    {
+      "source": "/assets/(.*)",
+      "destination": "/assets/$1"
     },
     {
       "source": "/(.*)",

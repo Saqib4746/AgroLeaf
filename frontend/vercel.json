@@ -1,6 +1,5 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "cleanUrls": true,
   "rewrites": [
     {
       "source": "/model/(.*)",
@@ -13,6 +12,14 @@
     {
       "source": "/wasm/(.*)",
       "destination": "/wasm/$1"
+    },
+    {
+      "source": "/samples/(.*)",
+      "destination": "/samples/$1"
+    },
+    {
+      "source": "/assets/(.*)",
+      "destination": "/assets/$1"
     },
     {
       "source": "/(.*)",
