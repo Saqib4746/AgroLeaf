@@ -23,17 +23,26 @@ export const Footer: React.FC = () => {
               <span>Tested on 3,007 Held-Out Samples</span>
             </div>
 
-            {/* NanStack Creator Badge */}
-            <div className="pt-1">
+            {/* NanStack Creator Badge (Brand Theme) */}
+            <div className="pt-2">
               <a
                 href="https://www.nanstack.tech"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center space-x-2 px-3 py-1.5 rounded-xl bg-forest-50 hover:bg-forest-100/80 border border-forest-200/80 text-forest-900 text-xs font-bold transition group"
+                className="inline-flex items-center space-x-2.5 px-3 py-2 rounded-2xl bg-gradient-to-r from-[#001833]/5 to-[#0077b6]/10 hover:to-[#0077b6]/20 border border-[#0077b6]/30 text-gray-900 transition group shadow-xs"
               >
-                <span className="text-gray-500 font-normal">Developed by</span>
-                <span className="text-forest-700 group-hover:text-forest-900 font-extrabold">NanStack</span>
-                <ExternalLink className="w-3.5 h-3.5 text-forest-600 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+                <img
+                  src="/nanstack-logo.png"
+                  alt="NanStack"
+                  className="h-7 w-auto object-contain group-hover:scale-105 transition-transform"
+                />
+                <div className="text-left">
+                  <p className="text-[10px] text-gray-500 font-medium leading-none">Developed by</p>
+                  <p className="text-xs font-extrabold text-[#002855] group-hover:text-[#0077b6] transition-colors mt-0.5">
+                    NanStack
+                  </p>
+                </div>
+                <ExternalLink className="w-3.5 h-3.5 text-[#0077b6] ml-1 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
               </a>
             </div>
           </div>

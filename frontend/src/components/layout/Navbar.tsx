@@ -114,19 +114,21 @@ export const Navbar: React.FC<NavbarProps> = ({
             })}
           </nav>
 
-          {/* Right Controls: NanStack Link, Engine Badge & Scan CTA */}
-          <div className="flex items-center space-x-2 sm:space-x-3">
-            {/* Developed by NanStack Link */}
+          {/* Right Controls: NanStack Logo, Engine Badge & Scan CTA */}
+          <div className="flex items-center space-x-2.5 sm:space-x-4">
+            {/* Clickable NanStack Logo */}
             <a
               href="https://www.nanstack.tech"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center space-x-1 sm:space-x-1.5 px-2 sm:px-2.5 py-1 rounded-full text-[11px] sm:text-xs font-semibold bg-gray-50 hover:bg-forest-50 text-gray-700 hover:text-forest-800 border border-gray-200 transition"
+              className="flex items-center hover:opacity-90 transition-opacity group"
               title="Developed by NanStack (www.nanstack.tech)"
             >
-              <span className="text-gray-400 font-normal">by</span>
-              <span className="font-bold text-forest-700">NanStack</span>
-              <ExternalLink className="w-2.5 h-2.5 sm:w-3 sm:h-3 text-forest-600" />
+              <img
+                src="/nanstack-logo.png"
+                alt="NanStack"
+                className="h-7 sm:h-9 w-auto object-contain group-hover:scale-105 transition-transform duration-200"
+              />
             </a>
 
             {/* Engine Status Pill (Desktop only) */}
