@@ -35,7 +35,7 @@ class NumberedCanvas(canvas.Canvas):
         
         self.setFont("Helvetica", 8)
         self.setFillColor(colors.HexColor("#64748b"))
-        self.drawRightString(558, 755, "Developed by NanStack (www.nanstack.tech)")
+        self.drawRightString(558, 755, "Department of Botany • University of Narowal")
         
         self.setStrokeColor(colors.HexColor("#cbd5e1"))
         self.setLineWidth(0.6)
@@ -45,7 +45,7 @@ class NumberedCanvas(canvas.Canvas):
         self.line(54, 42, 558, 42)
         self.setFont("Helvetica", 8)
         self.setFillColor(colors.HexColor("#64748b"))
-        self.drawString(54, 30, "AgroLeaf AI • Plain Language Farm & Crop Care Guide • www.nanstack.tech")
+        self.drawString(54, 30, "AgroLeaf AI • Dept. of Botany, University of Narowal • Supervisor: Dr. Aqsa Malik")
         page_text = f"Page {self._pageNumber} of {page_count}"
         self.drawRightString(558, 30, page_text)
             
@@ -210,8 +210,8 @@ def create_user_manual():
     meta_table = Table(
         [
             [
-                Paragraph("<b>Developer & Engineering:</b> NanStack (<font color='#0077b6'><u>www.nanstack.tech</u></font>)<br/><b>Supported Crops:</b> Tomato, Potato, Corn (Maize)", styles['BoxText']),
-                Paragraph("<b>Designed For:</b> Farmers, Gardeners, Agricultural Scouts, Students<br/><b>Core Engine:</b> Browser WebAssembly On-Device AI", styles['BoxText'])
+                Paragraph("<b>Institution:</b> Department of Botany, University of Narowal<br/><b>Supervisor:</b> Dr. Aqsa Malik", styles['BoxText']),
+                Paragraph("<b>Designed For:</b> Farmers, Gardeners, Agricultural Scouts, Students<br/><b>Supported Crops:</b> Tomato, Potato, Corn (Maize)", styles['BoxText'])
             ]
         ],
         colWidths=[250, 254],
@@ -293,8 +293,8 @@ def create_user_manual():
     nav_data = [
         [Paragraph("Navbar Section", styles['TableHead']), Paragraph("Purpose & What You Can Do", styles['TableHead'])],
         [
-            Paragraph("<b>NanStack Logo</b>", styles['TableCell']),
-            Paragraph("Top left clickable logo. Clicking this logo returns you to the Home page anytime.", styles['TableCell'])
+            Paragraph("<b>University of Narowal Crest</b>", styles['TableCell']),
+            Paragraph("Official emblem with Department of Botany identification. Clicking returns you to the Home page.", styles['TableCell'])
         ],
         [
             Paragraph("<b>📷 Leaf Scanner</b>", styles['TableCell']),
@@ -572,8 +572,8 @@ def create_user_manual():
         ("Q: Are the chemical spray recommendations safe to follow?",
          "A: AgroLeaf provides evidence-based Integrated Pest Management (IPM) guidelines. However, pesticide regulations, brand names, and application rates differ by country and province. Always verify with the official chemical label on your product and consult your local agricultural extension service."),
         
-        ("Q: Who developed AgroLeaf AI?",
-         "A: AgroLeaf AI was conceptualized, designed, and engineered by NanStack (www.nanstack.tech) to empower farmers, agricultural scouts, and home growers with modern, accessible artificial intelligence tools.")
+        ("Q: Under which department and supervision was AgroLeaf AI developed?",
+         "A: AgroLeaf AI was conceptualized and developed under the academic research supervision of Dr. Aqsa Malik at the Department of Botany, University of Narowal, bridging modern plant pathology, agronomy, and artificial intelligence.")
     ]
 
     for q, a in faqs:
@@ -594,20 +594,20 @@ def create_user_manual():
 
     story.append(Spacer(1, 8))
 
-    # NanStack Closing Sign-off
+    # Academic & University Closing Sign-off
     closing_box = Table(
         [
             [
-                Paragraph("<b>AgroLeaf AI — Smart Crop Protection</b>", ParagraphStyle('SignTitle', fontName='Helvetica-Bold', fontSize=9.5, textColor=dark_navy)),
-                Paragraph("<b>Engineering & Support:</b> <font color='#0077b6'><u>www.nanstack.tech</u></font>", ParagraphStyle('SignRight', fontName='Helvetica', fontSize=8.5, textColor=azure_blue, alignment=2))
+                Paragraph("<b>AgroLeaf AI — Department of Botany</b>", ParagraphStyle('SignTitle', fontName='Helvetica-Bold', fontSize=9.5, textColor=dark_navy)),
+                Paragraph("<b>Supervisor:</b> Dr. Aqsa Malik", ParagraphStyle('SignRight', fontName='Helvetica-Bold', fontSize=8.5, textColor=primary_color, alignment=2))
             ],
             [
                 Paragraph(
-                    "Empowering sustainable agriculture with reliable, on-device artificial intelligence. "
-                    "Protecting harvests, reducing crop losses, and promoting evidence-based crop care.",
+                    "Department of Botany, University of Narowal. "
+                    "Academic plant pathology diagnostic and Integrated Pest Management (IPM) research.",
                     ParagraphStyle('SignBody', fontName='Helvetica', fontSize=8, leading=11, textColor=text_muted)
                 ),
-                Paragraph("Version 1.0 (2026 Edition)", ParagraphStyle('SignVer', fontName='Helvetica', fontSize=8, textColor=text_muted, alignment=2))
+                Paragraph("University of Narowal", ParagraphStyle('SignVer', fontName='Helvetica', fontSize=8, textColor=text_muted, alignment=2))
             ]
         ],
         colWidths=[330, 174]

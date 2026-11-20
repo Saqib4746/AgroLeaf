@@ -6,8 +6,7 @@ import {
   BookOpen, 
   ClipboardList, 
   History, 
-  Cpu, 
-  ExternalLink 
+  Cpu
 } from 'lucide-react';
 
 interface NavbarProps {
@@ -76,17 +75,21 @@ export const Navbar: React.FC<NavbarProps> = ({
       <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
         {/* Main Row: Logo, Desktop Navigation & Action Buttons */}
         <div className="flex items-center justify-between h-14 sm:h-16">
-          {/* Logo & Brand */}
+          {/* Logo & Brand with University of Narowal Crest & Department of Botany */}
           <Link to="/" className="flex items-center space-x-2.5 sm:space-x-3 group shrink-0">
-            <div className="w-8 h-8 sm:w-10 sm:h-10 rounded-xl bg-forest-700 flex items-center justify-center text-white shadow-md shadow-forest-700/20 group-hover:scale-105 transition-transform duration-200">
-              <Sprout className="w-5 h-5 sm:w-6 sm:h-6 text-emerald-300" />
-            </div>
+            <img
+              src="/uon-logo.jpg"
+              alt="University of Narowal Logo"
+              className="h-10 sm:h-12 w-auto object-contain rounded-lg drop-shadow-xs group-hover:scale-105 transition-transform duration-200"
+            />
             <div>
               <div className="flex items-center space-x-1.5">
                 <span className="font-extrabold text-base sm:text-xl tracking-tight text-gray-900">AgroLeaf</span>
                 <span className="bg-forest-100 text-forest-800 text-[10px] sm:text-xs font-bold px-1.5 py-0.5 rounded border border-forest-200">AI</span>
               </div>
-              <p className="text-[9px] sm:text-[10px] text-gray-500 font-medium tracking-wide uppercase">Crop Health & Pest Detection</p>
+              <p className="text-[9px] sm:text-[10px] text-forest-800 font-extrabold tracking-wide uppercase">
+                Department of Botany • University of Narowal
+              </p>
             </div>
           </Link>
 
@@ -112,22 +115,13 @@ export const Navbar: React.FC<NavbarProps> = ({
             })}
           </nav>
 
-          {/* Right Controls: NanStack Logo, Engine Badge & Scan CTA */}
+          {/* Right Controls: Academic Department Tag, Engine Badge & Scan CTA */}
           <div className="flex items-center space-x-2.5 sm:space-x-4">
-            {/* Clickable NanStack Logo */}
-            <a
-              href="https://www.nanstack.tech"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center hover:opacity-90 transition-opacity group"
-              title="Developed by NanStack (www.nanstack.tech)"
-            >
-              <img
-                src="/nanstack-logo.png"
-                alt="NanStack"
-                className="h-7 sm:h-9 w-auto object-contain group-hover:scale-105 transition-transform duration-200"
-              />
-            </a>
+            {/* University Tag (Desktop only) */}
+            <div className="hidden xl:flex items-center space-x-1.5 px-3 py-1 rounded-full text-[11px] font-bold bg-forest-50 text-forest-800 border border-forest-200/80">
+              <span className="w-2 h-2 rounded-full bg-forest-600" />
+              <span>Dept. of Botany</span>
+            </div>
 
             {/* Engine Status Pill (Desktop only) */}
             <div 
